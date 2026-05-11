@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Writing Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>AI Writing Detector</h1>
+
+        <textarea id="text-input" placeholder="Paste text here..."></textarea>
+        <p>Character Count: <span id="char-count">0</span></p>
+        <p>Word Count: <span id="word-count">0</span></p>
+
+        <button id="analyze-btn">Analyze Text</button>
+
+        <div id="results">
+            <h2>Results</h2>
+            <p><strong>AI Vocabulary Matches:</strong> <span id="ai-vocab-count">-</span></p>
+            <p><strong>AI Score:</strong> <span id="ai-score">-</span></p>
+            <p><strong>Average Sentence Length:</strong> <span id="avg-length">-</span></p>
+            <p><strong>Vocabulary Diversity:</strong> <span id="vocab-diversity">-</span></p>
+            <p><strong>Repetition:</strong> <span id="repetition">-</span></p>
+            <p><strong>Sentence Variation:</strong> <span id="variation">-</span></p>
+            <h3>Reasons</h3>
+            <ul id="reasons-list"></ul>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
